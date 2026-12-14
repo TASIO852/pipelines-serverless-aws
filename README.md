@@ -34,7 +34,7 @@ O segundo pipeline resolve o que faltava no primeiro: orquestração explícita,
 pipelines-serverless-aws/
 ├── clima-openweather/      # 2026: src/ (lambda, glue), infra/ (Terraform), doc/
 ├── twitter-acoes-2022/     # 2022: src/ (batch, streaming), infra/terraform, notebooks/, doc/
-├── doc/
+├── doc/                    # biblioteca-compartilhada.md: padrão de biblioteca única para Lambda e Glue
 ├── .claude/
 └── README.md
 ```
@@ -49,3 +49,5 @@ pipelines-serverless-aws/
 ## Próximos passos
 
 Os padrões do `clima-openweather` (Lambda de ingestão, Step Functions, budget) viram módulos Terraform do [lakehouse-brasil-aberto](https://github.com/TASIO852/lakehouse-brasil-aberto), trocando RDS e Redshift por Iceberg e Athena.
+
+O código repetido entre os pipelines (conexão, log, retry e validação) vai para uma biblioteca compartilhada publicada como Lambda Layer e wheel do Glue. O padrão está em [`doc/biblioteca-compartilhada.md`](doc/biblioteca-compartilhada.md).
