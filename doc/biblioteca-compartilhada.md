@@ -76,4 +76,4 @@ A maior parte do tempo de um conector novo ia para infraestrutura e acesso. Com 
 
 ## Onde usar aqui
 
-O `clima-openweather` é o primeiro candidato: a Lambda de ingestão e o job do Glue repetem conexão e log. No [lakehouse-brasil-aberto](https://github.com/TASIO852/lakehouse-brasil-aberto) a biblioteca vira um módulo Terraform que publica a Layer e o wheel.
+O `clima-openweather` é o primeiro candidato: a Lambda de ingestão e o job do Glue repetem conexão e log. No lakehouse-brasil-aberto a biblioteca vira um módulo Terraform que publica a Layer e o wheel.

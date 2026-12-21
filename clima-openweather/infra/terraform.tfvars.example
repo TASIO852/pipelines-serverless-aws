@@ -1,0 +1,10 @@
+# infra/terraform.tfvars
+
+aws_region           = "us-east-1"
+project_name         = "clima-openweather"
+email_alerta         = "seu-email@exemplo.com"
+openweather_api_key  = "TROQUE_AQUI"
+
+# Defina o usuário e a senha aqui explicitamente
+db_user              = "usuario_do_banco"
+db_password          = "TROQUE_AQUI"
